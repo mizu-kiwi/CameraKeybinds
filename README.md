@@ -17,6 +17,7 @@ Or toggle between last and:
 -  third person, with "n"
 -  reverse third person, with "m"
 
+
 **All** keys can bey rebound!
 *Personally I love toggling third person perspective with one of my mouse buttons*
 
@@ -24,3 +25,9 @@ Languages:
 - English US
 - Polish
 
+# Warning! Don't use CameraTweaks
+### Using CameraTweaks Mod causes the client to crash.
+### If you need to adjust CameraDistance or use ViewClip, please use [Third Person (F5)](https://modrinth.com/mod/thirdperson).
+
+## SnapLook Preview
+![Camera Demo](https://raw.githubusercontent.com/mizu-kiwi/CameraKeybinds/screenshot/preview.gif)
