@@ -30,4 +30,4 @@ Languages:
 ### If you need to adjust CameraDistance or use ViewClip, please use [Third Person (F5)](https://modrinth.com/mod/thirdperson).
 
 ## SnapLook Preview
-![Camera Demo](https://raw.githubusercontent.com/mizu-kiwi/CameraKeybinds/screenshot/preview.gif)
+![Camera Demo](https://raw.githubusercontent.com/mizu-kiwi/CameraKeybinds/refs/heads/1.21.10/screenshot/preview.gif)
